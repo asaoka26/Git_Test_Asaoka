@@ -17,5 +17,7 @@
     echo "３回目編集しました";
     echo "４回目編集しました";
     ?>
+
+    <br><br><a href="index.html">トップページに戻る</a>
 </body>
 </html>
